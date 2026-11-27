@@ -1,0 +1,10 @@
+:root { color-scheme: light; font: 16px/1.8 "Segoe UI", "Microsoft YaHei", sans-serif; color: #25332e; background: #f6f7f4; }
+body { margin: 0; }
+main { max-width: 44rem; margin: 0 auto; padding: clamp(24px, 7vw, 76px) 24px; }
+header { border-bottom: 1px solid #c5cfc7; padding-bottom: 1rem; margin-bottom: 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); line-height: 1.25; margin: .5em 0 .3em; }
+h2 { font-size: 1.3rem; margin: 1.6em 0 .4em; }
+p { margin: .6em 0; }
+a { color: #235742; text-underline-offset: .2em; }
+footer { border-top: 1px solid #c5cfc7; padding-top: 1rem; margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.note { font-size: .9rem; }
